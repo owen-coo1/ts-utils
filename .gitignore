@@ -1,0 +1,8 @@
+# owen-coo1/ts-utils
+node_modules/
+dist/
+.vscode/
+.env.local
+.cache/
+Thumbs.db
+.pytest_cache/
